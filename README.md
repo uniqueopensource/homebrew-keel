@@ -1,5 +1,7 @@
 # Keel for Homebrew
 
+<img src="https://raw.githubusercontent.com/uniqueopensource/Keel/68284005531f112a9b2dedffa42fe09479dd474f/assets/keel-logo.svg" alt="Keel logo" width="112" height="112" />
+
 Official UniqueOSS tap for [Keel](https://github.com/uniqueopensource/Keel).
 
 ```sh
