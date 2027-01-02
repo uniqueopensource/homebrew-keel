@@ -1,6 +1,15 @@
-# Keel for Homebrew
+<div align="center">
 
-<img src="https://raw.githubusercontent.com/uniqueopensource/Keel/68284005531f112a9b2dedffa42fe09479dd474f/assets/keel-logo.svg" alt="Keel logo" width="112" height="112" />
+<h1><img src="https://raw.githubusercontent.com/uniqueopensource/Keel/main/assets/keel-logo.svg" width="34" alt=""> Keel for Homebrew</h1>
+
+**Install Keel on macOS and Linux with Homebrew.**
+
+[Website](https://uniqueoss.com) · [Issues](https://github.com/uniqueopensource/homebrew-keel/issues)
+
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/homebrew-keel?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/homebrew-keel/stargazers)
+[![License](https://img.shields.io/badge/license-Apache%202.0-2EA44F)](LICENSE)
+
+</div>
 
 Official UniqueOSS tap for [Keel](https://github.com/uniqueopensource/Keel).
 
